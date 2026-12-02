@@ -48,28 +48,33 @@
 ### Тестирование
 
 1. **Главное меню и загрузка базы данных из файла Excel (пункт 1):**
+   
    <img width="422" height="156" alt="image" src="https://github.com/user-attachments/assets/6416e6e2-4ae8-4dd1-9809-9ef3aebfe525" />
 
 2. **Просмотр содержимого таблиц базы данных (пункт 2):**
+   
    <img width="578" height="173" alt="image" src="https://github.com/user-attachments/assets/6a06e814-7556-43f6-9096-246db1ff66e3" />
    <img width="517" height="116" alt="image" src="https://github.com/user-attachments/assets/4d59b7a1-7e06-480d-af09-7e36d5c5da66" />
    <img width="880" height="120" alt="image" src="https://github.com/user-attachments/assets/912bc4d7-7863-485e-8f17-be9120706849" />
 
-4. **Добавление новой записи и проверка корректности ключей (пункт 4):**
+3. **Добавление новой записи и проверка корректности ключей (пункт 4):**
+   
    <img width="552" height="327" alt="image" src="https://github.com/user-attachments/assets/7d3b4e17-616a-4608-87af-130b61e356b4" />
    <img width="488" height="99" alt="image" src="https://github.com/user-attachments/assets/b8ef6cc4-ad97-4496-8700-84274cd62052" />
 
-6. **Удаление записи по ключу с каскадным удалением связей (пункт 3):**
+4. **Удаление записи по ключу с каскадным удалением связей (пункт 3):**
+   
    <img width="383" height="211" alt="image" src="https://github.com/user-attachments/assets/c441aa92-8b65-4af2-9361-c74c25dad4a7" />
    <img width="577" height="119" alt="image" src="https://github.com/user-attachments/assets/50a0af21-60df-4017-a297-48c02654d973" />
 
-8. **Выполнение четырёх LINQ-запросов (пункт 5):**
+5. **Выполнение четырёх LINQ-запросов (пункт 5):**
+   
    1. <img width="767" height="309" alt="image" src="https://github.com/user-attachments/assets/9082c6d6-32f5-42bb-bef1-636e5ef77bcb" />
    2. <img width="770" height="254" alt="image" src="https://github.com/user-attachments/assets/ae931531-1ef7-411c-82be-3265ebd7f6c7" />
    3. <img width="775" height="231" alt="image" src="https://github.com/user-attachments/assets/562f4564-9a7f-446b-8c11-e6c4e3084b67" />
    4. <img width="766" height="236" alt="image" src="https://github.com/user-attachments/assets/db495782-c4d0-483d-b3ea-69e8931d0451" />
 
-10. **Сохранение изменений обратно в файл Excel (пункт 6):**
-    <img width="436" height="148" alt="image" src="https://github.com/user-attachments/assets/4aa9a38c-ff3a-4f27-865c-c3a817f034de" />
-    <img width="381" height="69" alt="image" src="https://github.com/user-attachments/assets/9a85af16-4eb6-47f9-a5df-67d24a549517" />
-
+6. **Сохранение изменений обратно в файл Excel (пункт 6):**
+   
+   <img width="436" height="148" alt="image" src="https://github.com/user-attachments/assets/4aa9a38c-ff3a-4f27-865c-c3a817f034de" />
+   <img width="381" height="69" alt="image" src="https://github.com/user-attachments/assets/9a85af16-4eb6-47f9-a5df-67d24a549517" />
