@@ -1,4 +1,4 @@
-<img width="488" height="99" alt="image" src="https://github.com/user-attachments/assets/955ec939-9a50-4307-969d-d6dd916c0be3" /><img width="552" height="327" alt="image" src="https://github.com/user-attachments/assets/ea7e84d3-fb2f-494b-949e-dd1c5d174830" /># Распопов Егор ИТ-12 Лабораторная №5
+# Распопов Егор ИТ-12 Лабораторная №5
 
 # Задание 1
 
